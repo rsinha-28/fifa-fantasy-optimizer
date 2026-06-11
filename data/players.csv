@@ -1,0 +1,61 @@
+name,country,position,price,form,goals,assists,clean_sheets,expected_minutes,injury_status
+Harry Kane,England,FWD,10.5,9.2,6,3,0,90,fit
+Kylian Mbappe,France,FWD,10.5,9.0,8,4,0,90,fit
+Erling Haaland,Norway,FWD,10.5,8.8,7,2,0,90,fit
+Lionel Messi,Argentina,FWD,10.0,7.2,3,5,0,70,fit
+Vinicius Jr,Brazil,MID,10.0,8.5,6,5,0,85,fit
+Ousmane Dembele,France,MID,10.0,8.2,4,4,0,85,fit
+Lamine Yamal,Spain,FWD,9.5,8.7,4,6,0,90,fit
+Jude Bellingham,England,MID,9.5,8.6,4,5,0,90,fit
+Rodri,Spain,MID,9.0,8.9,2,4,0,90,fit
+Florian Wirtz,Germany,MID,9.0,8.4,3,5,0,88,fit
+Pedri,Spain,MID,9.0,8.2,2,4,0,85,fit
+Lautaro Martinez,Argentina,FWD,9.0,8.0,5,2,0,85,fit
+Bukayo Saka,England,FWD,8.5,8.3,4,5,0,88,fit
+Jamal Musiala,Germany,MID,8.5,8.3,4,4,0,87,fit
+Julian Alvarez,Argentina,FWD,8.5,7.8,5,3,0,85,fit
+Federico Valverde,Uruguay,MID,8.5,7.9,3,3,0,90,fit
+Phil Foden,England,MID,8.5,7.8,3,4,0,82,fit
+Kevin De Bruyne,Belgium,MID,8.5,8.0,3,7,0,80,fit
+Khvicha Kvaratskhelia,Georgia,FWD,8.0,7.9,4,4,0,85,fit
+Rafael Leao,Portugal,FWD,8.0,7.6,4,3,0,80,fit
+Antoine Griezmann,France,FWD,8.0,7.3,3,4,0,80,fit
+Son Heung-min,South Korea,FWD,8.0,7.5,3,3,0,85,fit
+Bernardo Silva,Portugal,MID,7.5,7.7,2,3,0,85,fit
+Alexis Mac Allister,Argentina,MID,7.5,7.4,2,3,0,88,fit
+Gavi,Spain,MID,7.5,7.5,2,3,0,80,fit
+Niclas Fullkrug,Germany,FWD,7.5,7.6,4,2,0,75,fit
+Richarlison,Brazil,FWD,7.5,7.2,3,1,0,78,fit
+Frenkie de Jong,Netherlands,MID,7.5,7.3,1,2,0,82,fit
+Aurelien Tchouameni,France,MID,7.0,7.4,1,2,0,85,fit
+Joao Neves,Portugal,MID,7.0,7.3,1,2,0,82,fit
+Ruben Dias,Portugal,DEF,7.0,8.1,1,0,3,90,fit
+Virgil van Dijk,Netherlands,DEF,7.0,8.0,1,0,3,90,fit
+Trent Alexander-Arnold,England,DEF,7.0,7.5,1,3,2,85,fit
+Achraf Hakimi,Morocco,DEF,7.0,7.8,2,3,2,90,fit
+Theo Hernandez,France,DEF,6.5,7.6,2,2,2,85,fit
+William Saliba,France,DEF,6.5,7.6,0,1,3,90,fit
+Jules Kounde,France,DEF,6.5,7.3,0,1,3,90,fit
+Alejandro Grimaldo,Spain,DEF,6.5,7.4,2,3,2,85,fit
+Joao Cancelo,Portugal,DEF,6.5,7.1,1,2,2,80,fit
+Reece James,England,DEF,6.5,7.2,1,2,2,75,fit
+Granit Xhaka,Switzerland,MID,6.5,7.1,1,2,0,88,fit
+Ronald Araujo,Uruguay,DEF,6.0,7.5,0,0,3,90,fit
+Lisandro Martinez,Argentina,DEF,6.0,7.2,0,0,3,85,fit
+Antonio Rudiger,Germany,DEF,6.0,7.1,0,0,2,90,fit
+Denzel Dumfries,Netherlands,DEF,6.0,7.0,1,1,2,80,fit
+Min-jae Kim,South Korea,DEF,6.0,7.3,0,0,2,88,fit
+Kyle Walker,England,DEF,6.0,7.0,0,1,2,82,fit
+Pau Cubarsi,Spain,DEF,6.0,7.4,0,0,3,85,fit
+Caglar Soyuncu,Turkey,DEF,5.5,6.8,0,0,2,85,fit
+Yuto Nagatomo,Japan,DEF,5.5,6.7,0,0,2,82,fit
+Alisson,Brazil,GKP,6.5,8.2,0,0,4,90,fit
+Thibaut Courtois,Belgium,GKP,6.5,8.0,0,0,3,90,fit
+Mike Maignan,France,GKP,5.5,7.8,0,0,4,90,fit
+Unai Simon,Spain,GKP,5.5,7.6,0,0,4,90,fit
+Manuel Neuer,Germany,GKP,5.5,7.5,0,0,3,90,fit
+Diogo Costa,Portugal,GKP,5.5,7.4,0,0,3,90,fit
+Jordan Pickford,England,GKP,5.5,7.3,0,0,3,90,fit
+Gregor Kobel,Switzerland,GKP,5.0,7.2,0,0,2,90,fit
+Bono,Morocco,GKP,5.0,7.0,0,0,2,90,fit
+Yann Sommer,Switzerland,GKP,5.0,7.1,0,0,2,88,fit
